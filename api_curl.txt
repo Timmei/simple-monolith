@@ -1,0 +1,39 @@
+登录
+curl -X POST http://127.0.0.1:8080/api/user/login \  
+-H "Content-Type: application/json" \
+-d '{"username":"admin","password":"123456"}'
+
+{"token":"eyJhbGciOiJIUzM4NCJ9.eyJ1c2VySWQiOjUsInVzZXJuYW1lIjoiYWRtaW4iLCJpYXQiOjE3OTYyNjY4NDgsImV4cCI6MTc5NjM1MzI0OH0.cUsEfw410H_1ZLsXxmca5puNngwk_UHY0decgqZhIoBjkjP7iUE2B5L9ZrR-PFmW","code":200}%     
+
+
+生成订单
+curl -X POST http://127.0.0.1:8080/api/order/create \
+-H "Content-Type: application/json" \
+-H "Authorization: Bearer eyJhbGciOiJIUzM4NCJ9.eyJ1c2VySWQiOjUsInVzZXJuYW1lIjoiYWRtaW4iLCJpYXQiOjE3OTYyNjY4NDgsImV4cCI6MTc5NjM1MzI0OH0.cUsEfw410H_1ZLsXxmca5puNngwk_UHY0decgqZhIoBjkjP7iUE2B5L9ZrR-PFmW" \
+-d '{
+    "userId": 5,
+    "goodsId": 1
+}'
+
+生成支付单
+curl -X POST http://127.0.0.1:8080/api/pay/create \
+-H "Content-Type: application/json" \
+-H "Authorization: Bearer eyJhbGciOiJIUzM4NCJ9.eyJ1c2VySWQiOjUsInVzZXJuYW1lIjoiYWRtaW4iLCJpYXQiOjE3OTYyNjY4NDgsImV4cCI6MTc5NjM1MzI0OH0.cUsEfw410H_1ZLsXxmca5puNngwk_UHY0decgqZhIoBjkjP7iUE2B5L9ZrR-PFmW" \
+-d '{
+    "orderId": 2128325261534875650
+}'
+
+{"payNo":"PAY-5827282508204498832b5f7c4bac747e","qrCodeUrl":"mock-pay://local-pay/PAY-5827282508204498832b5f7c4bac747e"}tim@192 ~ % 
+
+支付订单
+curl -X POST http://127.0.0.1:8080/api/pay/mock-success \
+-H "Content-Type: application/json" \
+-H "Authorization: Bearer eyJhbGciOiJIUzM4NCJ9.eyJ1c2VySWQiOjUsInVzZXJuYW1lIjoiYWRtaW4iLCJpYXQiOjE3OTYyNjY4NDgsImV4cCI6MTc5NjM1MzI0OH0.cUsEfw410H_1ZLsXxmca5puNngwk_UHY0decgqZhIoBjkjP7iUE2B5L9ZrR-PFmW" \
+-d '{
+    "payNo": "PAY-5827282508204498832b5f7c4bac747e"
+}'
+
+
+查询支付状态
+curl "http://127.0.0.1:8080/api/pay/query?payNo=PAY-5827282508204498832b5f7c4bac747e" \
+-H "Authorization: Bearer eyJhbGciOiJIUzM4NCJ9.eyJ1c2VySWQiOjUsInVzZXJuYW1lIjoiYWRtaW4iLCJpYXQiOjE3OTYyNjY4NDgsImV4cCI6MTc5NjM1MzI0OH0.cUsEfw410H_1ZLsXxmca5puNngwk_UHY0decgqZhIoBjkjP7iUE2B5L9ZrR-PFmW"
