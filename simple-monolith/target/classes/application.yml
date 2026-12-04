@@ -1,0 +1,29 @@
+server:
+  port: 8080
+spring:
+  datasource:
+    driver-class-name: com.mysql.cj.jdbc.Driver
+    url: jdbc:mysql://127.0.0.1:3306/simple_demo?useUnicode=true&characterEncoding=utf8&serverTimezone=Asia/Shanghai
+    username: root
+    password: Admin@2026
+  redis:
+    host: 127.0.0.1
+    port: 6379
+    database: 0
+mybatis-plus:
+  configuration:
+    map-underscore-to-camel-case: true
+jwt:
+  # 自己生成一个足够长的密钥，两个backend镜像用同一个！
+  secret: NjQzYjU0YzY0YjQ1NjQzYjU0YzY0YjQ1NjQzYjU0YzY0YjQ1NjQzYjU0YzY0YjQ1
+  expire: 86400000 # 24小时，单位毫秒
+pay:
+  mock: true
+alipay:
+  # 沙箱网关
+  gateway: https://openapi-sandbox.dl.alipaydev.com/gateway.do
+  app-id: 你的沙箱APPID
+  private-key: 你的应用私钥（PKCS8）
+  alipay-public-key: 支付宝沙箱公钥
+  # ngrok给你的公网回调地址，每次重启ngrok要改！
+  notify-url: https://xxxx.ngrok.io/api/pay/notify/alipay

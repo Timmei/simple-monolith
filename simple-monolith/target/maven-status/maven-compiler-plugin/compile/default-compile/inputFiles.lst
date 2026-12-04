@@ -1,0 +1,15 @@
+/Users/tim/Documents/200W企业项目/simple-monolith/src/main/java/com/demo/config/FilterConfig.java
+/Users/tim/Documents/200W企业项目/simple-monolith/src/main/java/com/demo/service/ProductService.java
+/Users/tim/Documents/200W企业项目/simple-monolith/src/main/java/com/demo/entity/User.java
+/Users/tim/Documents/200W企业项目/simple-monolith/src/main/java/com/demo/SimpleMonolithApplication.java
+/Users/tim/Documents/200W企业项目/simple-monolith/src/main/java/com/demo/service/ProductCacheService.java
+/Users/tim/Documents/200W企业项目/simple-monolith/src/main/java/com/demo/config/RedisConfig.java
+/Users/tim/Documents/200W企业项目/simple-monolith/src/main/java/com/demo/controller/ProductController.java
+/Users/tim/Documents/200W企业项目/simple-monolith/src/main/java/com/demo/service/UserService.java
+/Users/tim/Documents/200W企业项目/simple-monolith/src/main/java/com/demo/entity/Product.java
+/Users/tim/Documents/200W企业项目/simple-monolith/src/main/java/com/demo/mapper/UserMapper.java
+/Users/tim/Documents/200W企业项目/simple-monolith/src/main/java/com/demo/dto/ProductCacheDTO.java
+/Users/tim/Documents/200W企业项目/simple-monolith/src/main/java/com/demo/mapper/ProductMapper.java
+/Users/tim/Documents/200W企业项目/simple-monolith/src/main/java/com/demo/filter/JwtAuthFilter.java
+/Users/tim/Documents/200W企业项目/simple-monolith/src/main/java/com/demo/controller/UserController.java
+/Users/tim/Documents/200W企业项目/simple-monolith/src/main/java/com/demo/util/JwtUtil.java

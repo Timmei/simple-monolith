@@ -1,0 +1,6 @@
+com/demo/service/ProductCacheService.class
+com/demo/SimpleMonolithApplication.class
+com/demo/entity/User.class
+com/demo/controller/UserController.class
+com/demo/mapper/UserMapper.class
+com/demo/service/UserService.class
